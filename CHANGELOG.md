@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.4.8] - 2026-11-30
+
+### Changed
+
+- The cough post's summary names sleep as protection against catching a cold.
+
 ## [2.4.7] - 2026-11-30
 
 ### Added

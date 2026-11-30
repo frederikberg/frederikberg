@@ -26,7 +26,7 @@ alt_url: /blog/cough-and-cold-at-night/
 
 Kurz gesagt
 
-- **Den Schlaf zu unterstützen ist sinnvoll.** Keine Studie zeigt, dass besserer Schlaf eine Erkältung schneller abheilen lässt. Wer schlecht schläft, erkältet sich aber leichter, und eine durchgeschlafene Nacht ist für sich schon etwas wert.
+- **Guter Schlaf schützt davor, sich zu erkälten.** Erwachsene, die weniger als 7 Stunden pro Nacht geschlafen hatten, bekamen von einem verabreichten Erkältungsvirus fast dreimal so häufig eine Erkältung wie jemand mit 8 Stunden oder mehr. Ob besserer Schlaf eine Erkältung auch schneller abheilen lässt, ist nicht untersucht, aber plausibel, und eine durchgeschlafene Nacht ist für sich schon etwas wert.
 - **Wick MediNait ist im Kern ein Schmerzmittel und eine Schlaftablette als Saft.** Eine Dosis von 30 ml enthält Paracetamol, das Schlafmittel Doxylamin, den Hustenstiller Dextromethorphan, das abschwellende Ephedrin und 4,3 g Alkohol.
 - **Der belegte Teil kostet als Tabletten ein Zehntel.** Eine Paracetamol- oder Ibuprofen-Tablette plus eine halbe Doxylamin-Tablette mit 25 mg kosten zum Listenpreis etwa 0,45 € pro Nacht, eine Dosis MediNait etwa 4,25 €.
 - **Hustenstiller bringen bei Erkältungshusten kaum etwas.** Das beste Ergebnis für Dextromethorphan sind 12 bis 17 % weniger Hustenanfälle über drei Stunden, mit der doppelten Dosis von MediNait und aus Studien der Firma hinter Wick. Die Hausarzt-Leitlinie sieht keinen Nutzen gegenüber Placebo.
@@ -124,7 +124,7 @@ Die Hausarzt-Leitlinie nennt eine Gruppe pflanzlicher Mittel mit überwiegend po
 
 Bronchipret ist eine gute Wahl, aber nicht die einzige: Efeu allein und Pelargonie haben Evidenz derselben Art und Stärke. Alle drei beschleunigen die Besserung moderat, den Husten beenden sie nicht. Die Studien haben früh begonnen, die Thymian-Efeu-Studie innerhalb von zwei Tagen nach Beginn des Schleims, wie viel die Mittel in der zweiten Woche noch bringen, ist also offen. Eine 100-ml-Flasche Bronchipret reicht etwa sechs Tage und kostet 12,48 € Listenpreis oder 7,31 € online [\[22\]](https://www.medikamente-per-klick.de/bronchipret-saft-te-100ml-05566232), also etwa 1,20 bis 2,10 € pro Tag.
 
-Auch Honig hat ordentliche Evidenz. In einer Metaanalyse linderte er Husten besser als die übliche Versorgung [\[23\]](https://doi.org/10.1136/bmjebm-2020-111336). Er ist allerdings nicht vegan, und die Studien verglichen ihn meist mit der üblichen Versorgung und nicht mit Placebo.
+Auch Honig hat ordentliche Evidenz. In einer Metaanalyse linderte er Husten besser als die übliche Versorgung, wobei die Studien ihn meist damit und nicht mit Placebo verglichen [\[23\]](https://doi.org/10.1136/bmjebm-2020-111336).
 
 ## 8. Übersicht
 
