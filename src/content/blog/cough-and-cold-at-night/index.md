@@ -25,7 +25,7 @@ alt_url: /blog/cough-and-cold-at-night/de/
 
 In short
 
-- **Helping sleep is reasonable.** No trial shows that sleeping better during a cold makes it end sooner, but people who sleep badly catch colds more easily, and a night of sleep is worth something on its own.
+- **Good sleep protects against catching a cold.** Adults who had slept less than 7 hours a night were almost three times as likely to catch a cold from a virus given to them as those who slept 8 hours or more. Whether better sleep also makes a cold end sooner has not been tested, but it is plausible, and a night of sleep is worth something on its own.
 - **Wick MediNait is mainly a painkiller and a sleeping pill in a syrup.** Each 30 ml dose holds paracetamol, the sleep aid doxylamine, the cough suppressant dextromethorphan, the decongestant ephedrine and 4.3 g of alcohol.
 - **The part with evidence costs a tenth as tablets.** A paracetamol or ibuprofen tablet plus half a 25 mg doxylamine tablet comes to about 0.45 € a night at list price, against about 4.25 € for a dose of MediNait.
 - **Cough suppressants barely work for a cold cough.** The best result for dextromethorphan is 12 to 17 % fewer coughing bouts over three hours, at twice the dose MediNait contains, from trials by the company behind Wick. The German GP guideline sees no benefit over placebo.
@@ -123,7 +123,7 @@ The German GP guideline names a group of herbal preparations with mostly positiv
 
 Bronchipret is a reasonable choice, and it is not the only one: ivy alone and pelargonium have evidence of the same kind and strength. All three speed recovery up moderately rather than stop the cough. The trials took people early, the thyme and ivy trial within two days of the mucus starting, so it is unclear how much they still do in the second week. A 100 ml bottle of Bronchipret lasts about six days and costs 12.48 € list or 7.31 € online [\[22\]](https://www.medikamente-per-klick.de/bronchipret-saft-te-100ml-05566232), roughly 1.20 to 2.10 € a day.
 
-Honey also has decent evidence. In a meta-analysis it eased coughing more than usual care [\[23\]](https://doi.org/10.1136/bmjebm-2020-111336). It is not vegan, though, and its trials compared it mostly with usual care rather than placebo.
+Honey also has decent evidence. In a meta-analysis it eased coughing more than usual care, though its trials compared it mostly with usual care rather than placebo [\[23\]](https://doi.org/10.1136/bmjebm-2020-111336).
 
 ## 8. Overview
 
