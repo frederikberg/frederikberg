@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.4.7] - 2026-11-30
+
+### Added
+
+- Research post on cough and colds at night: what Wick MediNait contains and costs, cough suppressants, herbal cough syrups and sleep, in English and German.
+
 ## [2.4.6] - 2026-11-27
 
 ### Fixed
