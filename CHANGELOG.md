@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- SAL1, CKAD and Security+ link their Credly badges for verification; CKAD shows its expiry.
+
 ## [2.4.8] - 2026-11-30
 
 ### Changed
