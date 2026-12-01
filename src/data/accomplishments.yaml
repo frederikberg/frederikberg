@@ -9,6 +9,7 @@
   issuer: TryHackMe
   date: 2026-11
   expires: 2029-11
+  verify_url: https://www.credly.com/badges/4d9914e4-24c5-4e4b-8c91-419e926244c9
   cv:
     show: true
     label: TryHackMe Security Analyst Level 1 (SAL1)
@@ -18,7 +19,8 @@
   title: Certified Kubernetes Application Developer (CKAD)
   issuer: The Linux Foundation / CNCF
   date: 2025-12
-  expires: null
+  expires: 2027-12
+  verify_url: https://www.credly.com/badges/c95b446e-55bd-4290-863a-61a5c6e24bed
   cv:
     show: true
     label: Certified Kubernetes Application Developer (CKAD)
@@ -77,7 +79,7 @@
   issuer: CompTIA
   date: 2024-03
   expires: 2027-03
-  pdf: /certificates/comptia-security-plus.pdf
+  verify_url: https://www.credly.com/badges/6074db88-df06-4334-8d37-b979acc71525
   cv:
     show: true
     label: CompTIA Security+
