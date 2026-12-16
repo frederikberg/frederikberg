@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.4.10] - 2026-12-16
+
+### Added
+
+- TryHackMe Security Analyst Level 2 (SAL2) with its Credly badge for verification; the CV lists SAL1 and SAL2 together.
+
 ## [2.4.9] - 2026-12-01
 
 ### Changed
