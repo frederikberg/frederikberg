@@ -34,7 +34,7 @@ Elastic's prebuilt detection rules cover most of it, with my own rules where no 
 
 ## Security news
 
-Some attacks start before a patch exists, and the first warning is in the news, not in my logs. So Elastic reads advisories and security news itself: GitHub security advisories of the projects that run here, CISA's list of exploited vulnerabilities, Hacker News and a few news sites. A language model knows what runs in the cluster and sorts every item: critical wakes the agent right away, medium is looked at once a day, and the rest ends up in a daily digest.
+Some attacks start before a patch exists, and the first warning is in the news, not in my logs. So Elastic reads advisories and security news itself: GitHub security advisories of the projects that run here, CISA's list of exploited vulnerabilities, Hacker News and a few news sites. A language model knows what runs in the cluster and sorts every item: critical wakes the agent right away, medium is looked at once a day, and the rest ends up in a digest twice a week.
 
 ## Everything as code
 
