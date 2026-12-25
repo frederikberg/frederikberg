@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.4.11] - 2026-12-25
+
+### Changed
+
+- The homelab SOC page says the security digest comes twice a week, and the personal AI page no longer counts its public clients as two.
+
 ## [2.4.10] - 2026-12-16
 
 ### Added
