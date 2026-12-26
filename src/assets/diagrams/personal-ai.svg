@@ -68,26 +68,34 @@
   <rect class="box" x="40" y="380" width="440" height="50" rx="10"/>
   <text class="t" x="56" y="402">Agent service</text>
   <text class="s" x="56" y="420">starts and supervises sessions, reads their transcripts</text>
-  <path class="a" d="M145 430 V448"/>
-  <path class="a" d="M375 430 V448"/>
-  <rect class="warm" x="40" y="454" width="210" height="56" rx="10"/>
-  <text class="t" x="56" y="478">Claude Code</text>
-  <text class="s" x="56" y="497">the default engine</text>
-  <rect class="warm" x="270" y="454" width="210" height="56" rx="10"/>
-  <text class="t" x="286" y="478">Hermes Agent</text>
-  <text class="s" x="286" y="497">second engine, other models</text>
+  <path class="a" d="M108 430 V448"/>
+  <path class="a" d="M260 430 V448"/>
+  <path class="a" d="M412 430 V448"/>
+  <rect class="warm" x="40" y="454" width="136" height="56" rx="10"/>
+  <text class="t" x="52" y="478">Claude Code</text>
+  <text class="s" x="52" y="497">default engine</text>
+  <rect class="warm" x="192" y="454" width="136" height="56" rx="10"/>
+  <text class="t" x="204" y="478">Mistral Vibe</text>
+  <text class="s" x="204" y="497">Mistral's agent</text>
+  <rect class="warm" x="344" y="454" width="136" height="56" rx="10"/>
+  <text class="t" x="356" y="478">Hermes Agent</text>
+  <text class="s" x="356" y="497">other models</text>
 
   <text class="g" x="20" y="552">MODELS</text>
-  <path class="a" d="M110 510 V558"/>
-  <path class="a" d="M330 510 L262 558"/>
-  <path class="a" d="M420 510 V558"/>
-  <rect class="soft" x="20" y="564" width="150" height="56" rx="10"/>
-  <text class="t" x="34" y="588">Claude</text>
-  <text class="s" x="34" y="607">subscription</text>
-  <rect class="soft" x="185" y="564" width="150" height="56" rx="10"/>
-  <text class="t" x="199" y="588">Claude</text>
-  <text class="s" x="199" y="607">pay-per-use API</text>
-  <rect class="soft" x="350" y="564" width="150" height="56" rx="10"/>
-  <text class="t" x="364" y="588">Kimi K2.6</text>
-  <text class="s" x="364" y="607">Infomaniak, Swiss</text>
+  <path class="a" d="M108 510 V558"/>
+  <path class="a" d="M260 510 L198 558"/>
+  <path class="a" d="M390 510 L322 558"/>
+  <path class="a" d="M435 510 L445 558"/>
+  <rect class="soft" x="20" y="564" width="110" height="56" rx="10"/>
+  <text class="t" x="32" y="588">Claude</text>
+  <text class="s" x="32" y="607">subscription</text>
+  <rect class="soft" x="143" y="564" width="110" height="56" rx="10"/>
+  <text class="t" x="155" y="588">Mistral</text>
+  <text class="s" x="155" y="607">subscription</text>
+  <rect class="soft" x="267" y="564" width="110" height="56" rx="10"/>
+  <text class="t" x="279" y="588">Claude API</text>
+  <text class="s" x="279" y="607">pay-per-use</text>
+  <rect class="soft" x="390" y="564" width="110" height="56" rx="10"/>
+  <text class="t" x="402" y="588">Kimi K2.6</text>
+  <text class="s" x="402" y="607">at Infomaniak</text>
 </svg>

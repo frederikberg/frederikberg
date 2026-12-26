@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- The personal AI page and its diagram name Mistral Vibe as a third engine beside Claude Code and Hermes Agent.
+
 ## [2.4.11] - 2026-12-25
 
 ### Changed
