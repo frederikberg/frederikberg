@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- The site is built with Astro 7.5.3 and Tailwind CSS 4.3.5.
+
 ## [2.4.12] - 2026-12-26
 
 ### Changed
