@@ -6,9 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.4.13] - 2027-01-02
+
 ### Changed
 
-- The site is built with Astro 7.5.3 and Tailwind CSS 4.3.5.
+- The site is served by nginx 1.31, which closes the security holes fixed since 1.29.
+- The site is built with Astro 7.5.5 and Tailwind CSS 4.3.5.
 
 ## [2.4.12] - 2026-12-26
 
