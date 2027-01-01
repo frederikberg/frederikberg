@@ -9,7 +9,7 @@ RUN npm run build
 # The CV is maintained in its own repository; every image carries the version on its main branch.
 ADD --chmod=644 https://raw.githubusercontent.com/frederikberg/cv/main/cv.pdf dist/cv.pdf
 
-FROM nginx:1.29-alpine
+FROM nginx:1.31-alpine
 COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=build /src/dist /usr/share/nginx/html
 EXPOSE 80
